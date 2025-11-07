@@ -90,6 +90,7 @@ export const Component = (props: ImageAndTextProps) => {
       )}
       {hasContent && (
         <ContentContainer className={swm('hs-elevate-image-and-text__content-container')}>
+          <h2>This is a Heading H2</h2>
           {headingAndTextHeading && (
             <HeadingComponent
               additionalClassArray={['hs-elevate-image-and-text__title']}

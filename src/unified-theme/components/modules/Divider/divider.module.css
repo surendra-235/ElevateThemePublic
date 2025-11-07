@@ -1,0 +1,18 @@
+.divider {
+  width: 100%;
+  border: none;
+  border-top: var(--divider-thickness, 2px) var(--divider-style, solid)
+    var(--divider-color, #e1e1e1);
+  margin-top: var(--divider-margin-top, 24px);
+  margin-bottom: var(--divider-margin-bottom, 24px);
+}
+
+.hide-mobile {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hide-mobile {
+    display: block;
+  }
+}

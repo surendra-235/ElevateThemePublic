@@ -93,7 +93,11 @@ export { fields } from './fields.js';
 
 export { default as hublDataTemplate } from './hubl_data.hubl.html?raw';
 
-export const getServerSideProps = withUrlPath(fetchGatedPosts);
+// Server-side data fetching requires Content Hub Pro/Enterprise on HubSpot.
+// Rename the export so HubSpot builder won't treat this as a server-side module
+// during upload. If you have a Pro/Enterprise portal, restore the original
+// export name `getServerSideProps`.
+export const fetchServerSideProps = withUrlPath(fetchGatedPosts);
 
 export const meta: ModuleMeta = {
   label: 'Blog listing',
